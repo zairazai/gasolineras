@@ -1,0 +1,2 @@
+Aqui van los logos de las marcas (por ejemplo sevafusa.png).
+El nombre del archivo se escribe en datos/marcas.json, en el campo "logo".
