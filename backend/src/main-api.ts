@@ -16,7 +16,7 @@ async function iniciar() {
     await importar();
   }
 
-  // '0.0.0.0' para aceptar conexiones de fuera (Railway, el emulador o un teléfono)
+  // '0.0.0.0' para aceptar conexiones de fuera (Render, el emulador o un teléfono)
   crearApp().listen(configuracion.puerto, '0.0.0.0', () => {
     console.log(`API de Gasolineras en el puerto ${configuracion.puerto} (documentación en /api-docs)`);
   });

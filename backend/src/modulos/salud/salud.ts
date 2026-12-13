@@ -1,4 +1,4 @@
-// GET /salud: dice si la API y la base de datos responden. Railway la usa para saber si el servicio sirve
+// GET /salud: dice si la API y la base de datos responden. Render la usa para saber si el servicio sirve
 import { Router } from 'express';
 import type { OpenAPIRegistry } from '@asteasolutions/zod-to-openapi';
 import { z } from 'zod';

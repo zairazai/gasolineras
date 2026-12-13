@@ -44,21 +44,26 @@ Algunas marcas las sacamos de OpenStreetMap (© colaboradores de OpenStreetMap, 
 Los logos van en la carpeta publico/logos y el nombre del archivo se escribe en datos/marcas.json.
 
 
-Cómo publicarlo en Railway
+Cómo está publicado
 
-Va como un servicio aparte dentro del mismo proyecto de Railway que el POS, para no mover el POS.
+La API está en Render y la base de datos en Neon, los dos con plan gratuito.
+Dirección: https://gasolineras-x310.onrender.com  (documentación en /api-docs)
 
-1. En el proyecto: + Create > Database > PostgreSQL (una base solo para Gasolineras).
-2. + Create > GitHub Repo, elegir este repositorio y poner backend como carpeta raíz. Railway usa el Dockerfile.
-3. En Variables del servicio: DATABASE_URL = ${{Postgres.DATABASE_URL}}
-4. En Settings > Networking > Generate Domain, para tener la dirección pública.
+1. En Neon se creó un proyecto con PostgreSQL (región AWS US West 2, Oregon) y se copió su cadena de conexión.
+2. En Render: New > Web Service, con este repositorio, carpeta raíz backend, Docker, plan Free y región Oregon.
+3. En Environment Variables se puso DATABASE_URL con la cadena de conexión de Neon.
+4. Health Check Path: /api/v1/salud
 
-La primera vez que arranca la base está vacía, y el servidor carga las gasolineras solo.
+La primera vez que arranca, la base está vacía y el servidor carga las gasolineras solo.
+Cada vez que se sube un cambio a GitHub, Render vuelve a publicar solo.
+
+El plan gratuito de Render apaga el servidor después de 15 minutos sin uso.
+La primera petición después de eso tarda alrededor de un minuto mientras se enciende.
 
 
 Variables de entorno
 
-- PORT: el puerto (Railway lo pone solo).
+- PORT: el puerto (Render lo pone solo).
 - DATABASE_URL: la conexión a PostgreSQL.
 
 

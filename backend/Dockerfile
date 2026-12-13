@@ -1,4 +1,4 @@
-# Imagen para subir la API a Railway.
+# Imagen para publicar la API en Render.
 # Primero se compila TypeScript a JavaScript y después se arma una imagen solo con lo necesario.
 FROM node:20-alpine AS compilacion
 WORKDIR /app

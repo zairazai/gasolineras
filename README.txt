@@ -9,7 +9,7 @@ guardar puntos que no están registrados y ver el lugar en Google Street View.
 El proyecto tiene dos partes:
 
 - android: la app, hecha en Kotlin con Jetpack Compose.
-- backend: la API que usa la app, hecha en TypeScript con Express y PostgreSQL. Está publicada en Railway.
+- backend: la API que usa la app, hecha en TypeScript con Express y PostgreSQL. Está publicada en Render, con la base de datos en Neon.
 
 Cada carpeta tiene su propio README.txt con las instrucciones.
 
