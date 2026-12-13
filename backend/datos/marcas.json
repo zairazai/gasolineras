@@ -10,5 +10,6 @@
   { "id": 9, "nombre": "Red Petroil", "color": "#B71C1C", "logo": null },
   { "id": 10, "nombre": "Ahorro", "color": "#F9A825", "logo": null },
   { "id": 11, "nombre": "Trébol", "color": "#388E3C", "logo": null },
-  { "id": 12, "nombre": "Nitroil", "color": "#455A64", "logo": null }
+  { "id": 12, "nombre": "Nitroil", "color": "#455A64", "logo": null },
+  { "id": 13, "nombre": "Gaxo", "color": "#EF6C00", "logo": null }
 ]

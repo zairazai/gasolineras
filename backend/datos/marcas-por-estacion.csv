@@ -2,7 +2,7 @@
 7715;Pemex;si;AHOME GASOLINERA SA DE CV;PL/7168/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.78017,-109.0158
 3730;Chevron;si;AUTO SERVICIO DEGOLLADO SA DE CV;PL/2136/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79189,-108.9869
 9314;SmartGas;si;AUTO SERVICIO LA PIEDRERA SA DE CV;PL/8737/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79728,-109.0257
-9473;;no;AUTO SERVICIO LA PIEDRERA SA DE CV;PL/8734/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.82391,-108.9705
+9473;SmartGas;si;AUTO SERVICIO LA PIEDRERA SA DE CV;PL/8734/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.82391,-108.9705
 9511;SmartGas;si;AUTO SERVICIO LA PIEDRERA SA DE CV;PL/8733/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.80396,-108.9911
 9549;Pemex;no;AUTO SERVICIO LA PIEDRERA SA DE CV;PL/8736/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79141,-108.996
 9688;SmartGas;si;AUTO SERVICIO LA PIEDRERA SA DE CV;PL/8739/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.7832,-108.8765
@@ -23,28 +23,28 @@
 6771;Pemex;si;COMBUSTIBLES Y LUBRICANTES DE LOS MOCHIS SA DE CV;PL/4481/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.82665,-109.0444
 7485;;no;COMBUSTIBLES Y LUBRICANTES DE LOS MOCHIS SA DE CV;PL/4471/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.74572,-109.0289
 26545;;no;COMBUSTIBLES Y LUBRICANTES DE LOS MOCHIS SA DE CV;PL/22838/EXP/ES/2019;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.76634,-109.0268
-4101;;no;COMBUSTIBLES Y SERVICIOS VIÑEDOS SA DE CV;PL/2296/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.8216,-108.9782
-24077;;no;COSTA CALIDA SA DE CV;PL/20918/EXP/ES/2018;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.8071,-109.0232
+4101;Pemex;si;COMBUSTIBLES Y SERVICIOS VIÑEDOS SA DE CV;PL/2296/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.8216,-108.9782
+24077;ARCO;si;COSTA CALIDA SA DE CV;PL/20918/EXP/ES/2018;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.8071,-109.0232
 26120;Pemex;si;COSTA CALIDA SA DE CV;PL/22361/EXP/ES/2019;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.78386,-108.9808
 6412;Pemex;si;ESTACION DE SERVICIO MACIAS S DE RL;PL/4468/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79584,-108.9937
 7378;;no;ESTACION DE SERVICIOS EL TREBOL SA DE CV;PL/3701/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.83838,-108.9653
 7496;Trébol;si;ESTACION DE SERVICIOS EL TREBOL SA DE CV;PL/3708/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.77221,-108.9695
 9678;Pemex;si;HIDROSINA PLUS S A P I DE CV;PL/8499/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.80166,-109.0152
 24058;ARCO;si;ISABAL 3 SA DE CV;PL/20924/EXP/ES/2018;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.76311,-108.9839
-9907;;no;LIMA PROVEEDORA DE SERVICIOS SA DE CV;PL/8520/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.82428,-108.9659
+9907;Gaxo;si;LIMA PROVEEDORA DE SERVICIOS SA DE CV;PL/8520/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.82428,-108.9659
 13992;ARCO;si;MORATINES SA DE CV;PL/11997/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79513,-108.9972
-2045;;no;MULTISERVICIOS LA PILARICA SA DE CV;PL/371/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.7558,-108.9685
+2045;Pemex;si;MULTISERVICIOS LA PILARICA SA DE CV;PL/371/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.7558,-108.9685
 2092;ARCO;si;MULTISERVICIOS LA PILARICA SA DE CV;PL/402/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.80147,-108.9855
 2185;;no;MULTISERVICIOS LA PILARICA SA DE CV;PL/379/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.74504,-109.0079
 2276;Pemex;si;MULTISERVICIOS LA PILARICA SA DE CV;PL/361/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.8021,-108.9416
 2293;Pemex;si;MULTISERVICIOS LA PILARICA SA DE CV;PL/369/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.76829,-108.9937
 2377;Mobil;si;MULTISERVICIOS LA PILARICA SA DE CV;PL/367/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79476,-108.9733
 2398;Mobil;si;MULTISERVICIOS LA PILARICA SA DE CV;PL/412/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.80817,-109.0235
-2466;;no;MULTISERVICIOS LA PILARICA SA DE CV;PL/407/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79961,-108.9428
+2466;Gaxo;si;MULTISERVICIOS LA PILARICA SA DE CV;PL/407/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79961,-108.9428
 2471;Pemex;si;MULTISERVICIOS LA PILARICA SA DE CV;PL/377/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.76679,-108.9927
 2551;Ahorro;si;MULTISERVICIOS LA PILARICA SA DE CV;PL/409/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.77471,-108.9828
 2901;Mobil;si;MULTISERVICIOS LA PILARICA SA DE CV;PL/1240/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79534,-108.992
-20945;;no;MULTISERVICIOS LA PILARICA SA DE CV;PL/13684/EXP/ES/2016;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.80161,-108.949
+20945;Pemex;si;MULTISERVICIOS LA PILARICA SA DE CV;PL/13684/EXP/ES/2016;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.80161,-108.949
 7305;Red Petroil;si;PETROPLAZAS SA DE CV;PL/4855/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.77071,-108.9896
 10327;Red Petroil;si;PETROPLAZAS SA DE CV;PL/9537/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.80228,-108.9879
 10964;Pemex;si;SERVICIO DOBLE B SA DE CV;PL/3185/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.78473,-108.9978
