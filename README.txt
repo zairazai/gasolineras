@@ -11,6 +11,6 @@ El proyecto tiene dos partes:
 - android: la app, hecha en Kotlin con Jetpack Compose.
 - backend: la API que usa la app, hecha en TypeScript con Express y PostgreSQL. Está publicada en Railway.
 
-Cada carpeta tiene su propio README con las instrucciones.
+Cada carpeta tiene su propio README.txt con las instrucciones.
 
 Las ubicaciones de las gasolineras vienen del registro público de la Comisión Reguladora de Energía (CRE).
