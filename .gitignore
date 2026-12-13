@@ -1,0 +1,14 @@
+# Dependencias y compilados
+node_modules/
+dist/
+build/
+.gradle/
+.kotlin/
+.idea/
+*.iml
+# Datos privados o de cada PC
+.env
+local.properties
+*.log
+# El APK se entrega por correo, no va en el repositorio
+entrega/

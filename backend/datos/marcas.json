@@ -1,0 +1,10 @@
+[
+  { "id": 1, "nombre": "Sevafusa", "color": "#1565C0", "logo": null },
+  { "id": 2, "nombre": "SmartGas", "color": "#2E7D32", "logo": null },
+  { "id": 3, "nombre": "Chevron", "color": "#0D47A1", "logo": null },
+  { "id": 4, "nombre": "Excel", "color": "#E65100", "logo": null },
+  { "id": 5, "nombre": "Mesa Seca", "color": "#8D6E63", "logo": null },
+  { "id": 6, "nombre": "Pemex", "color": "#00695C", "logo": null },
+  { "id": 7, "nombre": "Mobil", "color": "#C62828", "logo": null },
+  { "id": 8, "nombre": "ARCO", "color": "#6A1B9A", "logo": null }
+]

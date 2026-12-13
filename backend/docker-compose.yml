@@ -1,0 +1,21 @@
+# PostgreSQL para probar en la PC. Usa el puerto 5433 para no chocar con el del POS (5432).
+name: gasolineras
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: gasolineras
+      POSTGRES_PASSWORD: gasolineras_local
+      POSTGRES_DB: gasolineras
+    ports:
+      - '127.0.0.1:5433:5432'
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./datos/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U gasolineras -d gasolineras']
+      interval: 3s
+      timeout: 3s
+      retries: 20
+volumes:
+  pgdata:

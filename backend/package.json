@@ -1,0 +1,45 @@
+{
+  "name": "gasolineras-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API REST del proyecto Gasolineras (Cómputo en la Nube)",
+  "main": "dist/main-api.js",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "dev": "ts-node src/main-api.ts",
+    "start": "node dist/main-api.js",
+    "tipos": "tsc --noEmit",
+    "test": "mocha",
+    "bd:levantar": "docker compose up -d --wait",
+    "bd:detener": "docker compose stop",
+    "datos:importar": "ts-node src/main-importar.ts"
+  },
+  "dependencies": {
+    "@asteasolutions/zod-to-openapi": "^9.1.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.3.0",
+    "pg": "^8.23.1",
+    "reflect-metadata": "^0.2.2",
+    "swagger-ui-express": "^5.0.1",
+    "typeorm": "^0.3.31",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/chai": "^4.3.20",
+    "@types/express": "^5.0.6",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^20.19.43",
+    "@types/pg": "^8.23.1",
+    "@types/supertest": "^7.2.1",
+    "@types/swagger-ui-express": "^4.1.8",
+    "chai": "^4.5.0",
+    "mocha": "^11.8.0",
+    "prettier": "^3.10.2",
+    "supertest": "^7.3.2",
+    "ts-node": "^10.9.2",
+    "typescript": "~5.9.3"
+  }
+}
