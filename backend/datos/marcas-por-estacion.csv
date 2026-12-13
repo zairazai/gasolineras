@@ -1,76 +1,76 @@
 ﻿id;marca;verificada (si/no);razon_social;permiso_cre;ver_en_street_view
-7715;;no;AHOME GASOLINERA SA DE CV;PL/7168/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.78017,-109.0158
-3730;;no;AUTO SERVICIO DEGOLLADO SA DE CV;PL/2136/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79189,-108.9869
-9314;SmartGas;no;AUTO SERVICIO LA PIEDRERA SA DE CV;PL/8737/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79728,-109.0257
+7715;Pemex;si;AHOME GASOLINERA SA DE CV;PL/7168/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.78017,-109.0158
+3730;Chevron;si;AUTO SERVICIO DEGOLLADO SA DE CV;PL/2136/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79189,-108.9869
+9314;SmartGas;si;AUTO SERVICIO LA PIEDRERA SA DE CV;PL/8737/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79728,-109.0257
 9473;;no;AUTO SERVICIO LA PIEDRERA SA DE CV;PL/8734/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.82391,-108.9705
-9511;;no;AUTO SERVICIO LA PIEDRERA SA DE CV;PL/8733/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.80396,-108.9911
+9511;SmartGas;si;AUTO SERVICIO LA PIEDRERA SA DE CV;PL/8733/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.80396,-108.9911
 9549;Pemex;no;AUTO SERVICIO LA PIEDRERA SA DE CV;PL/8736/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79141,-108.996
-9688;SmartGas;no;AUTO SERVICIO LA PIEDRERA SA DE CV;PL/8739/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.7832,-108.8765
-9803;;no;AUTO SERVICIO LA PIEDRERA SA DE CV;PL/8735/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.77943,-109.0018
-9889;Pemex;no;AUTO SERVICIO LA PIEDRERA SA DE CV;PL/8738/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.78156,-108.9871
+9688;SmartGas;si;AUTO SERVICIO LA PIEDRERA SA DE CV;PL/8739/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.7832,-108.8765
+9803;SmartGas;si;AUTO SERVICIO LA PIEDRERA SA DE CV;PL/8735/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.77943,-109.0018
+9889;SmartGas;si;AUTO SERVICIO LA PIEDRERA SA DE CV;PL/8738/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.78156,-108.9871
 23500;;no;AUTO SERVICIO LA PIEDRERA SA DE CV;PL/20762/EXP/ES/2017;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.81976,-108.9792
 24522;;no;AUTO SERVICIO LA PIEDRERA SA DE CV;PL/21329/EXP/ES/2018;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.72303,-108.9876
-24694;;no;AUTO SERVICIO LA PIEDRERA SA DE CV;PL/21485/EXP/ES/2018;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.78367,-109.0163
-5975;;no;CENTRO DE SERVICIOS DE EXCELENCIA SA DE CV;PL/4063/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.80255,-108.9986
-6506;;no;CENTRO DE SERVICIOS DE EXCELENCIA SA DE CV;PL/4066/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.80577,-109.0132
-13909;Pemex;no;COMBUSTIBLES DE LOS MOCHIS SA DE CV;PL/12618/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.78569,-108.9928
-10187;Pemex;no;COMBUSTIBLES VELARDE ESPINOZA SA DE CV;PL/8922/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.78401,-108.981
-10225;;no;COMBUSTIBLES VELARDE ESPINOZA SA DE CV;PL/9055/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.78974,-108.99
-13439;Pemex;no;COMBUSTIBLES VELARDE ESPINOZA SA DE CV;PL/11299/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79753,-109.0067
-25785;;no;COMBUSTIBLES VELARDE ESPINOZA SA DE CV;PL/22143/EXP/ES/2019;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.77241,-109.0005
-30588;;no;COMBUSTIBLES VELARDE ESPINOZA SA DE CV;CNE/PL/389/EXP/ES/2025;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.78352,-109.0052
-5973;;no;COMBUSTIBLES Y LUBRICANTES DE LOS MOCHIS SA DE CV;PL/4482/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79885,-108.9881
-6771;Pemex;no;COMBUSTIBLES Y LUBRICANTES DE LOS MOCHIS SA DE CV;PL/4481/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.82665,-109.0444
+24694;SmartGas;si;AUTO SERVICIO LA PIEDRERA SA DE CV;PL/21485/EXP/ES/2018;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.78367,-109.0163
+5975;Pemex;si;CENTRO DE SERVICIOS DE EXCELENCIA SA DE CV;PL/4063/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.80255,-108.9986
+6506;Pemex;si;CENTRO DE SERVICIOS DE EXCELENCIA SA DE CV;PL/4066/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.80577,-109.0132
+13909;SmartGas;si;COMBUSTIBLES DE LOS MOCHIS SA DE CV;PL/12618/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.78569,-108.9928
+10187;Pemex;si;COMBUSTIBLES VELARDE ESPINOZA SA DE CV;PL/8922/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.78401,-108.981
+10225;Pemex;si;COMBUSTIBLES VELARDE ESPINOZA SA DE CV;PL/9055/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.78974,-108.99
+13439;Pemex;si;COMBUSTIBLES VELARDE ESPINOZA SA DE CV;PL/11299/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79753,-109.0067
+25785;Pemex;si;COMBUSTIBLES VELARDE ESPINOZA SA DE CV;PL/22143/EXP/ES/2019;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.77241,-109.0005
+30588;Pemex;si;COMBUSTIBLES VELARDE ESPINOZA SA DE CV;CNE/PL/389/EXP/ES/2025;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.78352,-109.0052
+5973;Pemex;si;COMBUSTIBLES Y LUBRICANTES DE LOS MOCHIS SA DE CV;PL/4482/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79885,-108.9881
+6771;Pemex;si;COMBUSTIBLES Y LUBRICANTES DE LOS MOCHIS SA DE CV;PL/4481/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.82665,-109.0444
 7485;;no;COMBUSTIBLES Y LUBRICANTES DE LOS MOCHIS SA DE CV;PL/4471/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.74572,-109.0289
 26545;;no;COMBUSTIBLES Y LUBRICANTES DE LOS MOCHIS SA DE CV;PL/22838/EXP/ES/2019;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.76634,-109.0268
 4101;;no;COMBUSTIBLES Y SERVICIOS VIÑEDOS SA DE CV;PL/2296/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.8216,-108.9782
 24077;;no;COSTA CALIDA SA DE CV;PL/20918/EXP/ES/2018;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.8071,-109.0232
-26120;;no;COSTA CALIDA SA DE CV;PL/22361/EXP/ES/2019;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.78386,-108.9808
-6412;;no;ESTACION DE SERVICIO MACIAS S DE RL;PL/4468/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79584,-108.9937
+26120;Pemex;si;COSTA CALIDA SA DE CV;PL/22361/EXP/ES/2019;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.78386,-108.9808
+6412;Pemex;si;ESTACION DE SERVICIO MACIAS S DE RL;PL/4468/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79584,-108.9937
 7378;;no;ESTACION DE SERVICIOS EL TREBOL SA DE CV;PL/3701/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.83838,-108.9653
-7496;;no;ESTACION DE SERVICIOS EL TREBOL SA DE CV;PL/3708/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.77221,-108.9695
-9678;Pemex;no;HIDROSINA PLUS S A P I DE CV;PL/8499/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.80166,-109.0152
-24058;;no;ISABAL 3 SA DE CV;PL/20924/EXP/ES/2018;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.76311,-108.9839
+7496;Trébol;si;ESTACION DE SERVICIOS EL TREBOL SA DE CV;PL/3708/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.77221,-108.9695
+9678;Pemex;si;HIDROSINA PLUS S A P I DE CV;PL/8499/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.80166,-109.0152
+24058;ARCO;si;ISABAL 3 SA DE CV;PL/20924/EXP/ES/2018;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.76311,-108.9839
 9907;;no;LIMA PROVEEDORA DE SERVICIOS SA DE CV;PL/8520/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.82428,-108.9659
-13992;;no;MORATINES SA DE CV;PL/11997/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79513,-108.9972
+13992;ARCO;si;MORATINES SA DE CV;PL/11997/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79513,-108.9972
 2045;;no;MULTISERVICIOS LA PILARICA SA DE CV;PL/371/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.7558,-108.9685
-2092;;no;MULTISERVICIOS LA PILARICA SA DE CV;PL/402/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.80147,-108.9855
+2092;ARCO;si;MULTISERVICIOS LA PILARICA SA DE CV;PL/402/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.80147,-108.9855
 2185;;no;MULTISERVICIOS LA PILARICA SA DE CV;PL/379/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.74504,-109.0079
-2276;Mobil;no;MULTISERVICIOS LA PILARICA SA DE CV;PL/361/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.8021,-108.9416
-2293;Mobil;no;MULTISERVICIOS LA PILARICA SA DE CV;PL/369/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.76829,-108.9937
-2377;;no;MULTISERVICIOS LA PILARICA SA DE CV;PL/367/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79476,-108.9733
-2398;Pemex;no;MULTISERVICIOS LA PILARICA SA DE CV;PL/412/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.80817,-109.0235
+2276;Pemex;si;MULTISERVICIOS LA PILARICA SA DE CV;PL/361/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.8021,-108.9416
+2293;Pemex;si;MULTISERVICIOS LA PILARICA SA DE CV;PL/369/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.76829,-108.9937
+2377;Mobil;si;MULTISERVICIOS LA PILARICA SA DE CV;PL/367/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79476,-108.9733
+2398;Mobil;si;MULTISERVICIOS LA PILARICA SA DE CV;PL/412/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.80817,-109.0235
 2466;;no;MULTISERVICIOS LA PILARICA SA DE CV;PL/407/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79961,-108.9428
-2471;;no;MULTISERVICIOS LA PILARICA SA DE CV;PL/377/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.76679,-108.9927
-2551;;no;MULTISERVICIOS LA PILARICA SA DE CV;PL/409/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.77471,-108.9828
-2901;;no;MULTISERVICIOS LA PILARICA SA DE CV;PL/1240/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79534,-108.992
+2471;Pemex;si;MULTISERVICIOS LA PILARICA SA DE CV;PL/377/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.76679,-108.9927
+2551;Ahorro;si;MULTISERVICIOS LA PILARICA SA DE CV;PL/409/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.77471,-108.9828
+2901;Mobil;si;MULTISERVICIOS LA PILARICA SA DE CV;PL/1240/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79534,-108.992
 20945;;no;MULTISERVICIOS LA PILARICA SA DE CV;PL/13684/EXP/ES/2016;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.80161,-108.949
-7305;;no;PETROPLAZAS SA DE CV;PL/4855/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.77071,-108.9896
-10327;;no;PETROPLAZAS SA DE CV;PL/9537/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.80228,-108.9879
-10964;;no;SERVICIO DOBLE B SA DE CV;PL/3185/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.78473,-108.9978
+7305;Red Petroil;si;PETROPLAZAS SA DE CV;PL/4855/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.77071,-108.9896
+10327;Red Petroil;si;PETROPLAZAS SA DE CV;PL/9537/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.80228,-108.9879
+10964;Pemex;si;SERVICIO DOBLE B SA DE CV;PL/3185/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.78473,-108.9978
 13703;;no;SERVICIO ESPIÑEIRO SA DE CV;PL/11434/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.81942,-109.0315
 5981;;no;SERVICIOS DEL CERRO DE LA MEMORIA SA DE CV;PL/4093/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.84357,-108.9821
-6085;Chevron;no;SERVICIOS DEL CERRO DE LA MEMORIA SA DE CV;PL/4087/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.8123,-108.9594
+6085;Chevron;si;SERVICIOS DEL CERRO DE LA MEMORIA SA DE CV;PL/4087/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.8123,-108.9594
 6945;;no;SERVICIOS DEL CERRO DE LA MEMORIA SA DE CV;PL/4090/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.83106,-108.9706
-2073;Chevron;no;SERVICIOS DEL VALLE DEL FUERTE SA DE CV;PL/380/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.77298,-109.0001
-2110;Sevafusa;no;SERVICIOS DEL VALLE DEL FUERTE SA DE CV;PL/374/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.73669,-109.0138
-2132;Sevafusa;no;SERVICIOS DEL VALLE DEL FUERTE SA DE CV;PL/413/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.81053,-109.0028
-2215;Sevafusa;no;SERVICIOS DEL VALLE DEL FUERTE SA DE CV;PL/370/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.78968,-109.0119
-2241;Sevafusa;no;SERVICIOS DEL VALLE DEL FUERTE SA DE CV;PL/391/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79292,-109.0046
-2246;Sevafusa;no;SERVICIOS DEL VALLE DEL FUERTE SA DE CV;PL/390/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.82133,-108.9919
-2254;Sevafusa;no;SERVICIOS DEL VALLE DEL FUERTE SA DE CV;PL/381/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.76621,-108.9903
-2311;Chevron;no;SERVICIOS DEL VALLE DEL FUERTE SA DE CV;PL/362/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.80633,-108.9826
+2073;Chevron;si;SERVICIOS DEL VALLE DEL FUERTE SA DE CV;PL/380/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.77298,-109.0001
+2110;Chevron;si;SERVICIOS DEL VALLE DEL FUERTE SA DE CV;PL/374/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.73669,-109.0138
+2132;Chevron;si;SERVICIOS DEL VALLE DEL FUERTE SA DE CV;PL/413/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.81053,-109.0028
+2215;Chevron;si;SERVICIOS DEL VALLE DEL FUERTE SA DE CV;PL/370/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.78968,-109.0119
+2241;Chevron;si;SERVICIOS DEL VALLE DEL FUERTE SA DE CV;PL/391/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79292,-109.0046
+2246;Chevron;si;SERVICIOS DEL VALLE DEL FUERTE SA DE CV;PL/390/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.82133,-108.9919
+2254;Chevron;si;SERVICIOS DEL VALLE DEL FUERTE SA DE CV;PL/381/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.76621,-108.9903
+2311;Chevron;si;SERVICIOS DEL VALLE DEL FUERTE SA DE CV;PL/362/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.80633,-108.9826
 2330;Sevafusa;no;SERVICIOS DEL VALLE DEL FUERTE SA DE CV;PL/406/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.77709,-108.9852
-2359;Sevafusa;no;SERVICIOS DEL VALLE DEL FUERTE SA DE CV;PL/360/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79409,-108.9943
-2446;Sevafusa;no;SERVICIOS DEL VALLE DEL FUERTE SA DE CV;PL/387/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.77642,-109.0221
-2463;Sevafusa;no;SERVICIOS DEL VALLE DEL FUERTE SA DE CV;PL/399/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.77955,-109.0072
-2495;Sevafusa;no;SERVICIOS DEL VALLE DEL FUERTE SA DE CV;PL/395/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79107,-108.9767
-2498;Sevafusa;no;SERVICIOS DEL VALLE DEL FUERTE SA DE CV;PL/404/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.77663,-108.9864
-2567;Sevafusa;no;SERVICIOS DEL VALLE DEL FUERTE SA DE CV;PL/392/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.81244,-108.9844
-2951;Sevafusa;no;SERVICIOS DEL VALLE DEL FUERTE SA DE CV;PL/1258/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79427,-109.0214
+2359;Chevron;si;SERVICIOS DEL VALLE DEL FUERTE SA DE CV;PL/360/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79409,-108.9943
+2446;Chevron;si;SERVICIOS DEL VALLE DEL FUERTE SA DE CV;PL/387/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.77642,-109.0221
+2463;Chevron;si;SERVICIOS DEL VALLE DEL FUERTE SA DE CV;PL/399/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.77955,-109.0072
+2495;Chevron;si;SERVICIOS DEL VALLE DEL FUERTE SA DE CV;PL/395/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79107,-108.9767
+2498;Chevron;si;SERVICIOS DEL VALLE DEL FUERTE SA DE CV;PL/404/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.77663,-108.9864
+2567;Pemex;si;SERVICIOS DEL VALLE DEL FUERTE SA DE CV;PL/392/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.81244,-108.9844
+2951;Pemex;si;SERVICIOS DEL VALLE DEL FUERTE SA DE CV;PL/1258/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79427,-109.0214
 3498;Mesa Seca;no;SERVICIOS MESASECA SA DE CV;PL/1658/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.77991,-108.9725
-10850;Mesa Seca;no;SERVICIOS MESASECA SA DE CV;PL/2988/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.82056,-109.0031
-11025;Mesa Seca;no;SERVICIOS MESASECA SA DE CV;PL/3139/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.80215,-109.0351
-23288;;no;TOPOSIN SA DE CV;PL/20588/EXP/ES/2017;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.8024,-109.0099
+10850;Pemex;si;SERVICIOS MESASECA SA DE CV;PL/2988/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.82056,-109.0031
+11025;Pemex;si;SERVICIOS MESASECA SA DE CV;PL/3139/EXP/ES/2015;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.80215,-109.0351
+23288;Nitroil;si;TOPOSIN SA DE CV;PL/20588/EXP/ES/2017;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.8024,-109.0099
 27018;;no;TRANSPORTADORA DE COMBUSTIBLES TOPOLOBAMEX SA DE CV;PL/23266/EXP/ES/2020;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.79379,-109.0332
-24070;ARCO;no;VALDECASA SA DE CV;PL/20931/EXP/ES/2018;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.76696,-109.0052
+24070;ARCO;si;VALDECASA SA DE CV;PL/20931/EXP/ES/2018;https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=25.76696,-109.0052

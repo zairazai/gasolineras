@@ -6,5 +6,9 @@
   { "id": 5, "nombre": "Mesa Seca", "color": "#8D6E63", "logo": "mesa-seca.png" },
   { "id": 6, "nombre": "Pemex", "color": "#00695C", "logo": "pemex.png" },
   { "id": 7, "nombre": "Mobil", "color": "#C62828", "logo": "mobil.png" },
-  { "id": 8, "nombre": "ARCO", "color": "#6A1B9A", "logo": "arco.png" }
+  { "id": 8, "nombre": "ARCO", "color": "#6A1B9A", "logo": "arco.png" },
+  { "id": 9, "nombre": "Red Petroil", "color": "#B71C1C", "logo": null },
+  { "id": 10, "nombre": "Ahorro", "color": "#F9A825", "logo": null },
+  { "id": 11, "nombre": "Trébol", "color": "#388E3C", "logo": null },
+  { "id": 12, "nombre": "Nitroil", "color": "#455A64", "logo": null }
 ]
