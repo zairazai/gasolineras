@@ -1,10 +1,16 @@
-# Gasolineras
+Gasolineras
 
-Proyecto final de Cómputo en la Nube. App Android que muestra la gasolinera más cercana a un punto del mapa, clasificadas por marca, con radio de búsqueda, puntos guardados y Street View.
+Proyecto final de Cómputo en la Nube
 
-| Carpeta | Contenido |
-|---|---|
-| [`android/`](android/README.md) | App nativa en Kotlin con Jetpack Compose |
-| [`backend/`](backend/README.md) | API REST en TypeScript con Express y PostgreSQL, publicada en Railway |
+Es una app para Android que te dice cuál es la gasolinera más cercana a cualquier punto del mapa.
+Las gasolineras salen clasificadas por marca, puedes cambiar el radio de búsqueda (200, 300, 400 m y más),
+guardar puntos que no están registrados y ver el lugar en Google Street View.
 
-Datos de las estaciones: registro público de la Comisión Reguladora de Energía (CRE).
+El proyecto tiene dos partes:
+
+- android: la app, hecha en Kotlin con Jetpack Compose.
+- backend: la API que usa la app, hecha en TypeScript con Express y PostgreSQL. Está publicada en Railway.
+
+Cada carpeta tiene su propio README con las instrucciones.
+
+Las ubicaciones de las gasolineras vienen del registro público de la Comisión Reguladora de Energía (CRE).

@@ -1,58 +1,50 @@
-# App Android de Gasolineras
+App Android de Gasolineras
 
-Aplicación nativa en Kotlin con Jetpack Compose. Funciona desde Android 7.0 (API 24).
+La app está hecha en Kotlin con Jetpack Compose y funciona desde Android 7.0.
 
-## Abrirla en Android Studio
 
-1. Encender el backend en la PC (ver [su README](../backend/README.md)).
-2. Copiar esta carpeta `android` a una ruta corta, por ejemplo `AndroidStudioProjects/Gasolineras`. Las rutas muy largas pueden dar errores de compilación en Windows.
-3. En Android Studio: **File > Open** y elegir esa carpeta. Esperar a que termine la sincronización.
-4. Elegir un emulador y presionar **Run**.
+Cómo abrirla
 
-En el emulador, la ubicación se cambia en **Extended controls > Location**. Para la demostración: 25.7930, -108.9945.
+1. Abrir Android Studio, ir a File > Open y elegir esta carpeta.
+2. Esperar a que termine de sincronizar.
+3. Elegir un emulador o conectar el teléfono y darle a Run.
 
-## Dirección del backend
+Para probar en el emulador con una ubicación de Los Mochis se puede usar 25.7930, -108.9945
+(en Extended controls > Location).
 
-Está en `gradle.properties`:
 
-```
-apiUrl=http://10.0.2.2:8090/
-```
+Dirección del backend
 
-`10.0.2.2` es la PC vista desde el emulador, así que **este valor no sirve en un teléfono**. Al publicar el backend se cambia por su dirección `https://.../` (con la diagonal final) y se vuelve a generar el APK.
+La dirección de la API está en el archivo gradle.properties, en la línea apiUrl.
+Si se cambia esa dirección hay que volver a generar el APK.
 
-## Generar el APK
 
-Menú **Build** de Android Studio, opción para generar APK. También desde la terminal, en esta carpeta: `./gradlew assembleDebug`. Queda en `app/build/outputs/apk/debug/`.
+Cómo generar el APK
 
-Es un APK de depuración: se puede instalar directamente, pero no sirve para Google Play.
+En Android Studio: Build > Generate App Bundles or APKs > Generate APKs.
+El archivo queda en app/build/outputs/apk/debug/
 
-## Carpetas
 
-En `app/src/main/java/com/example/gasolineras/`:
+Cómo está organizado el código (app/src/main/java/com/example/gasolineras)
 
-| Carpeta | Contenido |
-|---|---|
-| `data/` | Modelos, rutas de la API, repositorio y preferencias |
-| `presentation/` | Pantallas y `GasolinerasViewModel` |
-| `components/` | Mapa, marcadores, logos y Street View |
-| `ui/theme/` | Colores |
+- data: los modelos, las rutas de la API con Retrofit, el repositorio y las preferencias.
+- presentation: las pantallas y el ViewModel.
+- components: el mapa, los marcadores, el logo de cada marca y el botón de Street View.
+- ui/theme: los colores de la app.
 
-## Librerías
 
-| Librería | Versión | Para qué | Práctica |
-|---|---|---|---|
-| Jetpack Compose (BOM) y Material 3 | 2026.02.01 | Interfaz | Varias |
-| Material Icons Extended | 1.6.0 | Iconos | Varias |
-| Navigation Compose | 2.9.5 | Cambiar de pantalla | 01 y 12 |
-| Retrofit y conversor Gson | 2.9.0 | Consumir la API | 12 |
-| Coil | 2.5.0 | Cargar logos e imágenes | 09 |
-| osmdroid | 6.1.18 | Mapa, con imágenes de OpenTopoMap | 14 |
-| Activity Compose, Core KTX, Lifecycle | 1.13.0, 1.19.1, 2.11.1 | Base de Android | Varias |
-| JUnit | 4.13.2 | Pruebas | |
+Librerías que usamos
 
-El mapa no necesita clave de Google. **Ver en Street View** abre el lugar en Google Maps o en el navegador.
+- Jetpack Compose y Material 3, para la interfaz.
+- Navigation Compose, para cambiar de pantalla (práctica 01).
+- Retrofit con Gson, para conectarse a la API (práctica 12).
+- Coil, para cargar los logos (práctica 09).
+- osmdroid, para el mapa (práctica 14). Las imágenes del mapa son de OpenTopoMap.
+- JUnit, para las pruebas.
 
-## Permisos
+Street View se abre en la app de Google Maps con su enlace oficial, así que no se necesita ninguna clave de Google.
 
-Internet y ubicación. Si se niega la ubicación, la app sigue funcionando: basta con tocar el mapa.
+
+Permisos
+
+La app pide internet y ubicación. Si no se da permiso de ubicación, igual funciona: solo hay que tocar el mapa.

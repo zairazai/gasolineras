@@ -1,56 +1,70 @@
-# Backend de Gasolineras
+Backend de Gasolineras
 
-API REST en TypeScript con Express y PostgreSQL. Reutiliza la base del POS de abarrotes: validación, errores, formato de respuesta, Swagger y migraciones.
+Es la API que usa la app. Está hecha en TypeScript con Express y la base de datos es PostgreSQL.
+Tomamos como base el backend del POS de abarrotes que hicimos en otra materia: la validación con Zod,
+el manejo de errores, el formato de las respuestas, la documentación con Swagger y las migraciones.
 
-## Ejecutarlo en la PC
 
-Requisitos: Node 20 o superior y Docker Desktop encendido. Dentro de esta carpeta:
+Cómo correrlo en la PC
 
-1. `npm install`
-2. Copiar `.env.example` como `.env`.
-3. `npm run bd:levantar` enciende PostgreSQL (puerto 5433, aparte del POS).
-4. `npm run datos:importar` crea las tablas y carga las gasolineras.
-5. `npm run dev` enciende la API.
+Se necesita Node 20 o más nuevo y Docker Desktop abierto. Dentro de esta carpeta:
 
-Documentación interactiva: <http://localhost:8090/api-docs>. Pruebas: `npm test` (necesita el paso 3).
+1. npm install
+2. Copiar el archivo .env.example y llamarlo .env
+3. npm run bd:levantar      (enciende PostgreSQL en el puerto 5433, para no chocar con el del POS)
+4. npm run dev              (enciende la API; la primera vez carga las gasolineras)
 
-Desde el emulador de Android la PC se llama `10.0.2.2`, así que la API está en `http://10.0.2.2:8090`.
+La documentación de las rutas queda en http://localhost:8090/api-docs
+Las pruebas se corren con npm test (con la base encendida).
 
-## Verificar las marcas
+Desde el emulador de Android, la PC se llama 10.0.2.2, o sea que la API está en http://10.0.2.2:8090
 
-El registro de la CRE trae la razón social, no la marca. En `datos/marcas-por-estacion.csv` están las 75 estaciones de Los Mochis (12 km alrededor del centro):
 
-1. Abrir el enlace de la última columna y ver qué marca tiene la estación. La foto puede ser antigua.
-2. Escribir la marca igual que en `datos/marcas.json` y cambiar `no` por `si`.
-3. Guardar como CSV separado por punto y coma, en UTF-8, y repetir `npm run datos:importar`.
+Rutas principales (todas empiezan con /api/v1)
 
-Ya hay marcas puestas, todas **sin verificar**: Sevafusa (14) y Mesa Seca (3) por el parecido con la razón social, y 16 estaciones más (Pemex, Chevron, SmartGas, Mobil y ARCO) según OpenStreetMap, por cercanía de 80 m o menos. Datos © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright), licencia ODbL; pueden estar desactualizados.
+- GET /salud: dice si la API y la base responden.
+- GET /marcas: las marcas con su color y logo.
+- GET /gasolineras: las gasolineras más cercanas a un punto, se puede filtrar por marca.
+- GET /gasolineras/cercanas: la más cercana y las que quedan dentro del radio.
+- GET /gasolineras/:id: el detalle de una gasolinera.
+- GET, POST /puntos y DELETE /puntos/:id: ver, guardar y borrar los puntos del teléfono.
 
-Para agregar una marca se añade a `datos/marcas.json` con un `id` nuevo. El logo oficial se copia en `publico/logos/` y su nombre de archivo se escribe en `logo`.
 
-## Publicarlo en Railway
+De dónde salen los datos
 
-Se publica como un servicio aparte, en el mismo proyecto de Railway que el POS. El POS no se toca.
+Las gasolineras vienen del registro público de la CRE (datos/cre-estaciones.xml). Ese registro trae
+el nombre de la empresa, el permiso y las coordenadas, pero no la marca ni la dirección.
 
-1. En el proyecto de Railway: **+ Create > Database > PostgreSQL**. Esta base es solo de Gasolineras.
-2. **+ Create** otra vez y subir esta carpeta `backend` (desde GitHub o con `railway up`). Railway encuentra el `Dockerfile` solo.
-3. En el servicio nuevo, pestaña **Variables**: `DATABASE_URL` = `${{Postgres.DATABASE_URL}}` (la referencia a la base del paso 1).
-4. Pestaña **Settings > Networking > Generate Domain** para obtener la dirección pública.
-5. Ruta de salud (**Settings > Healthcheck Path**): `/api/v1/salud`.
+La marca de cada estación la ponemos nosotros en datos/marcas-por-estacion.csv. Para cambiarla:
+se abre el enlace de la estación, se ve qué marca tiene, se escribe igual que en datos/marcas.json
+y se cambia "no" por "si" en la columna de verificada. Después se corre npm run datos:importar.
 
-La primera vez que arranca, la base está vacía y el servidor carga las gasolineras solo (tarda unos segundos). Si después cambian las marcas en el CSV, se vuelve a publicar y se corre `npm run datos:importar` con la `DATABASE_URL` pública de Railway en el `.env`.
+Algunas marcas las sacamos de OpenStreetMap (© colaboradores de OpenStreetMap, licencia ODbL).
 
-## Variables de entorno
+Los logos van en la carpeta publico/logos y el nombre del archivo se escribe en datos/marcas.json.
 
-| Variable | Uso |
-|---|---|
-| `PORT` | Puerto. Railway lo asigna solo |
-| `DATABASE_URL` | Conexión a PostgreSQL |
 
-## Limitaciones
+Cómo publicarlo en Railway
 
-- De 15,053 estaciones del registro se importan 14,963; las otras 90 no tienen coordenadas útiles.
-- El registro no incluye dirección.
+Va como un servicio aparte dentro del mismo proyecto de Railway que el POS, para no mover el POS.
+
+1. En el proyecto: + Create > Database > PostgreSQL (una base solo para Gasolineras).
+2. + Create > GitHub Repo, elegir este repositorio y poner backend como carpeta raíz. Railway usa el Dockerfile.
+3. En Variables del servicio: DATABASE_URL = ${{Postgres.DATABASE_URL}}
+4. En Settings > Networking > Generate Domain, para tener la dirección pública.
+
+La primera vez que arranca la base está vacía, y el servidor carga las gasolineras solo.
+
+
+Variables de entorno
+
+- PORT: el puerto (Railway lo pone solo).
+- DATABASE_URL: la conexión a PostgreSQL.
+
+
+Limitaciones
+
+- Del registro de la CRE se usan 14,963 de 15,053 estaciones. Las otras 90 no traen coordenadas.
+- No hay direcciones porque el registro no las trae.
 - La distancia es en línea recta, no por calle.
-- Street View se abre en Google Maps desde la app; el backend no lo usa.
-- Los puntos se separan por un código del teléfono, sin inicio de sesión.
+- Los puntos guardados se separan por un código de cada teléfono, no hay inicio de sesión.
