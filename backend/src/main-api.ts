@@ -9,12 +9,10 @@ async function iniciar() {
   await fuenteDatos.initialize();
   await fuenteDatos.runMigrations();
 
-  // La primera vez que arranca en la nube la base está vacía, así que cargamos las gasolineras.
-  const [{ total }] = await fuenteDatos.query('SELECT count(*)::int AS total FROM gasolinera');
-  if (total === 0) {
-    console.log('La base está vacía, importando gasolineras...');
-    await importar();
-  }
+  // Cada vez que arranca carga los datos de la carpeta datos (gasolineras, marcas y logos).
+  // No duplica nada: si ya existen, los actualiza. Así, al subir un cambio a GitHub, Render lo aplica solo.
+  const r = await importar();
+  console.log(`Datos cargados: ${r.estaciones} gasolineras, ${r.marcas} marcas`);
 
   // '0.0.0.0' para aceptar conexiones de fuera (Render, el emulador o un teléfono)
   crearApp().listen(configuracion.puerto, '0.0.0.0', () => {

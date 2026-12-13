@@ -12,7 +12,7 @@ Se necesita Node 20 o más nuevo y Docker Desktop abierto. Dentro de esta carpet
 1. npm install
 2. Copiar el archivo .env.example y llamarlo .env
 3. npm run bd:levantar      (enciende PostgreSQL en el puerto 5433, para no chocar con el del POS)
-4. npm run dev              (enciende la API; la primera vez carga las gasolineras)
+4. npm run dev              (enciende la API y carga los datos de la carpeta datos)
 
 La documentación de las rutas queda en http://localhost:8090/api-docs
 Las pruebas se corren con npm test (con la base encendida).
@@ -37,7 +37,8 @@ el nombre de la empresa, el permiso y las coordenadas, pero no la marca ni la di
 
 La marca de cada estación la ponemos nosotros en datos/marcas-por-estacion.csv. Para cambiarla:
 se abre el enlace de la estación, se ve qué marca tiene, se escribe igual que en datos/marcas.json
-y se cambia "no" por "si" en la columna de verificada. Después se corre npm run datos:importar.
+y se cambia "no" por "si" en la columna de verificada. Después se sube a GitHub y Render lo carga solo
+(en la PC basta con volver a encender la API, o correr npm run datos:importar).
 
 Algunas marcas las sacamos de OpenStreetMap (© colaboradores de OpenStreetMap, licencia ODbL).
 
@@ -54,7 +55,7 @@ Dirección: https://gasolineras-x310.onrender.com  (documentación en /api-docs)
 3. En Environment Variables se puso DATABASE_URL con la cadena de conexión de Neon.
 4. Health Check Path: /api/v1/salud
 
-La primera vez que arranca, la base está vacía y el servidor carga las gasolineras solo.
+Cada vez que arranca, el servidor carga los datos de la carpeta datos sin duplicar nada.
 Cada vez que se sube un cambio a GitHub, Render vuelve a publicar solo.
 
 El plan gratuito de Render apaga el servidor después de 15 minutos sin uso.
