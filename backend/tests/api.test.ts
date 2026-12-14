@@ -6,7 +6,7 @@ import { crearApp } from '../src/app';
 import { importar, leerMarcasPorEstacion, leerRegistro } from '../src/importar';
 import { fuenteDatos } from '../src/infraestructura/fuente';
 
-// Punto de Los Mochis que usamos en el video; los resultados salen del registro real de la CRE
+// Punto de Los Mochis que usamos en las pruebas; los resultados salen del registro real de la CRE
 const PUNTO = 'lat=25.793&lng=-108.9945';
 const CERCANAS = `/api/v1/gasolineras/cercanas?${PUNTO}`;
 interface G {
